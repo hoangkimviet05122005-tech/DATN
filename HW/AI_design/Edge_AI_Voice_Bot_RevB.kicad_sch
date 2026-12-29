@@ -1,0 +1,6498 @@
+(kicad_sch 
+  (version 20211123) 
+  (generator eeschema) 
+  (uuid "14650c5a-c3e9-4dfc-914c-1a6a99f34eab") 
+  (paper "A3") 
+  (title_block 
+    (title "Edge AI Voice Bot - Module schematic") 
+    (date "2026-12-29") 
+    (rev "B")
+  ) 
+  (lib_symbols 
+    (symbol "EdgeBot:DevKit_N16R8" 
+      (pin_names 
+        (offset 0.65)
+      ) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "U" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "ESP32-S3 N16R8 DEVKIT" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "DevKit_N16R8_0_1" 
+        (rectangle 
+          (start -25.4 29.21) 
+          (end 25.4 -29.21) 
+          (stroke 
+            (width .254) 
+            (type default)
+          ) 
+          (fill 
+            (type background)
+          )
+        )
+      ) 
+      (symbol "DevKit_N16R8_1_1" 
+        (pin power_out line 
+          (at -30.48 26.67 0) 
+          (length 5.08) 
+          (name "3V3" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.1" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at -30.48 24.13 0) 
+          (length 5.08) 
+          (name "3V3" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.2" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at -30.48 21.59 0) 
+          (length 5.08) 
+          (name "EN" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.3" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin output line 
+          (at -30.48 19.05 0) 
+          (length 5.08) 
+          (name "GPIO4" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.4" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin output line 
+          (at -30.48 16.51 0) 
+          (length 5.08) 
+          (name "GPIO5" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.5" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -30.48 13.97 0) 
+          (length 5.08) 
+          (name "GPIO6" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.6" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin output line 
+          (at -30.48 11.43 0) 
+          (length 5.08) 
+          (name "GPIO7" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.7" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin output line 
+          (at -30.48 8.89 0) 
+          (length 5.08) 
+          (name "GPIO15" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.8" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin output line 
+          (at -30.48 6.35 0) 
+          (length 5.08) 
+          (name "GPIO16" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.9" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -30.48 3.81 0) 
+          (length 5.08) 
+          (name "GPIO17" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.10" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -30.48 1.27 0) 
+          (length 5.08) 
+          (name "GPIO18" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.11" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at -30.48 -1.27 0) 
+          (length 5.08) 
+          (name "GPIO8" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.12" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at -30.48 -3.81 0) 
+          (length 5.08) 
+          (name "GPIO3" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.13" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at -30.48 -6.35 0) 
+          (length 5.08) 
+          (name "GPIO46" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.14" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at -30.48 -8.89 0) 
+          (length 5.08) 
+          (name "GPIO9" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.15" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at -30.48 -11.43 0) 
+          (length 5.08) 
+          (name "GPIO10" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.16" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin bidirectional line 
+          (at -30.48 -13.97 0) 
+          (length 5.08) 
+          (name "GPIO11" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.17" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin bidirectional line 
+          (at -30.48 -16.51 0) 
+          (length 5.08) 
+          (name "GPIO12" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.18" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -30.48 -19.05 0) 
+          (length 5.08) 
+          (name "GPIO13" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.19" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at -30.48 -21.59 0) 
+          (length 5.08) 
+          (name "GPIO14" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.20" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at -30.48 -24.13 0) 
+          (length 5.08) 
+          (name "5V" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.21" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at -30.48 -26.67 0) 
+          (length 5.08) 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J1.22" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at 30.48 26.67 180) 
+          (length 5.08) 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.1" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 24.13 180) 
+          (length 5.08) 
+          (name "TX/GPIO43" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.2" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 21.59 180) 
+          (length 5.08) 
+          (name "RX/GPIO44" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.3" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 19.05 180) 
+          (length 5.08) 
+          (name "GPIO1" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.4" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 16.51 180) 
+          (length 5.08) 
+          (name "GPIO2" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.5" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 13.97 180) 
+          (length 5.08) 
+          (name "GPIO42" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.6" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 11.43 180) 
+          (length 5.08) 
+          (name "GPIO41" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.7" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 8.89 180) 
+          (length 5.08) 
+          (name "GPIO40" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.8" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 6.35 180) 
+          (length 5.08) 
+          (name "GPIO39" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.9" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 3.81 180) 
+          (length 5.08) 
+          (name "GPIO38" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.10" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 1.27 180) 
+          (length 5.08) 
+          (name "GPIO37" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.11" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 -1.27 180) 
+          (length 5.08) 
+          (name "GPIO36" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.12" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 -3.81 180) 
+          (length 5.08) 
+          (name "GPIO35" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.13" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 -6.35 180) 
+          (length 5.08) 
+          (name "GPIO0" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.14" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 -8.89 180) 
+          (length 5.08) 
+          (name "GPIO45" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.15" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 -11.43 180) 
+          (length 5.08) 
+          (name "GPIO48" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.16" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 -13.97 180) 
+          (length 5.08) 
+          (name "GPIO47" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.17" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 -16.51 180) 
+          (length 5.08) 
+          (name "GPIO21" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.18" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 -19.05 180) 
+          (length 5.08) 
+          (name "GPIO20" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.19" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 30.48 -21.59 180) 
+          (length 5.08) 
+          (name "GPIO19" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.20" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at 30.48 -24.13 180) 
+          (length 5.08) 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.21" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at 30.48 -26.67 180) 
+          (length 5.08) 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.12 1.12)
+              )
+            )
+          ) 
+          (number "J3.22" 
+            (effects 
+              (font 
+                (size 0.8 0.8)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:USB_C_5V_Sink" 
+      (pin_names 
+        (offset 0.65)
+      ) 
+      (pin_numbers hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "J" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "USB-C 5V SINK" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "USB_C_5V_Sink_0_1" 
+        (rectangle 
+          (start -12.7 7.62) 
+          (end 12.7 -7.62) 
+          (stroke 
+            (width .254) 
+            (type default)
+          ) 
+          (fill 
+            (type background)
+          )
+        )
+      ) 
+      (symbol "USB_C_5V_Sink_1_1" 
+        (pin power_out line 
+          (at 17.78 2.54 180) 
+          (length 5.08) 
+          (name "VBUS" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "VBUS" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin power_out line 
+          (at 17.78 -2.54 180) 
+          (length 5.08) 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "GND" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:INMP441_Module" 
+      (pin_names 
+        (offset 0.65)
+      ) 
+      (pin_numbers hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "U" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "INMP441" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "INMP441_Module_0_1" 
+        (rectangle 
+          (start -15.24 12.7) 
+          (end 15.24 -12.7) 
+          (stroke 
+            (width .254) 
+            (type default)
+          ) 
+          (fill 
+            (type background)
+          )
+        )
+      ) 
+      (symbol "INMP441_Module_1_1" 
+        (pin input line 
+          (at -20.32 2.54 0) 
+          (length 5.08) 
+          (name "SCK" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "SCK" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -20.32 -2.54 0) 
+          (length 5.08) 
+          (name "WS" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "WS" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin output line 
+          (at 20.32 0 180) 
+          (length 5.08) 
+          (name "SD" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "SD" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at 0 17.78 270) 
+          (length 5.08) 
+          (name "VDD" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "VDD" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at -5.08 -17.78 90) 
+          (length 5.08) 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "GND" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at 5.08 -17.78 90) 
+          (length 5.08) 
+          (name "L/R" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "LR" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:MAX98357A_Module" 
+      (pin_names 
+        (offset 0.65)
+      ) 
+      (pin_numbers hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "U" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "MAX98357A" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "MAX98357A_Module_0_1" 
+        (rectangle 
+          (start -15.24 15.24) 
+          (end 15.24 -15.24) 
+          (stroke 
+            (width .254) 
+            (type default)
+          ) 
+          (fill 
+            (type background)
+          )
+        )
+      ) 
+      (symbol "MAX98357A_Module_1_1" 
+        (pin input line 
+          (at -20.32 10.16 0) 
+          (length 5.08) 
+          (name "BCLK" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "BCLK" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -20.32 5.08 0) 
+          (length 5.08) 
+          (name "LRC" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "LRC" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -20.32 0 0) 
+          (length 5.08) 
+          (name "DIN" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "DIN" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -20.32 -5.08 0) 
+          (length 5.08) 
+          (name "SD/MODE" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "SD" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -20.32 -10.16 0) 
+          (length 5.08) 
+          (name "GAIN" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "GAIN" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin output line 
+          (at 20.32 2.54 180) 
+          (length 5.08) 
+          (name "OUT+" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "OUTP" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin output line 
+          (at 20.32 -2.54 180) 
+          (length 5.08) 
+          (name "OUT-" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "OUTN" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at 0 20.32 270) 
+          (length 5.08) 
+          (name "VIN" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "VIN" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at 0 -20.32 90) 
+          (length 5.08) 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "GND" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:OLED_Module" 
+      (pin_names 
+        (offset 0.65)
+      ) 
+      (pin_numbers hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "U" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "OLED 0.96 128x64" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "OLED_Module_0_1" 
+        (rectangle 
+          (start -15.24 12.7) 
+          (end 15.24 -12.7) 
+          (stroke 
+            (width .254) 
+            (type default)
+          ) 
+          (fill 
+            (type background)
+          )
+        )
+      ) 
+      (symbol "OLED_Module_1_1" 
+        (pin bidirectional line 
+          (at -20.32 2.54 0) 
+          (length 5.08) 
+          (name "SDA" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "SDA" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin input line 
+          (at -20.32 -2.54 0) 
+          (length 5.08) 
+          (name "SCL" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "SCL" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at 0 17.78 270) 
+          (length 5.08) 
+          (name "VCC" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "VCC" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin power_in line 
+          (at 0 -17.78 90) 
+          (length 5.08) 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "GND" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:C_Polarized" 
+      (pin_names 
+        (offset 0.65) hide
+      ) 
+      (pin_numbers hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "C" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "470uF/16V" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "C_Polarized_0_1" 
+        (polyline 
+          (pts 
+            (xy -2.794 0.889) 
+            (xy 2.794 0.889)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy -2.794 -0.889) 
+            (xy 2.794 -0.889)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy -4.572 1.397) 
+            (xy -3.302 1.397)
+          ) 
+          (stroke 
+            (width 0.18) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy -3.937 0.762) 
+            (xy -3.937 2.032)
+          ) 
+          (stroke 
+            (width 0.18) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        )
+      ) 
+      (symbol "C_Polarized_1_1" 
+        (pin passive line 
+          (at 0 6.35 270) 
+          (length 5.461) 
+          (name "+" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 0 -6.35 90) 
+          (length 5.461) 
+          (name "-" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:C" 
+      (pin_names 
+        (offset 0.65) hide
+      ) 
+      (pin_numbers hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "C" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "100nF" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "C_0_1" 
+        (polyline 
+          (pts 
+            (xy -2.794 0.889) 
+            (xy 2.794 0.889)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy -2.794 -0.889) 
+            (xy 2.794 -0.889)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        )
+      ) 
+      (symbol "C_1_1" 
+        (pin passive line 
+          (at 0 6.35 270) 
+          (length 5.461) 
+          (name "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 0 -6.35 90) 
+          (length 5.461) 
+          (name "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:R" 
+      (pin_names 
+        (offset 0.65) hide
+      ) 
+      (pin_numbers hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "R" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "10k" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "R_0_1" 
+        (rectangle 
+          (start -1.27 2.921) 
+          (end 1.27 -2.921) 
+          (stroke 
+            (width .254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        )
+      ) 
+      (symbol "R_1_1" 
+        (pin passive line 
+          (at 0 6.35 270) 
+          (length 3.429) 
+          (name "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 0 -6.35 90) 
+          (length 3.429) 
+          (name "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:SW" 
+      (pin_names 
+        (offset 0.65) hide
+      ) 
+      (pin_numbers hide) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "SW" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "TACT SW" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "SW_0_1" 
+        (circle 
+          (center 0 2.032) 
+          (radius 0.4318) 
+          (stroke 
+            (width .254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (circle 
+          (center 0 -2.032) 
+          (radius 0.4318) 
+          (stroke 
+            (width .254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy 0.254 2.032) 
+            (xy 2.286 -1.524)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy 3.302 0.635) 
+            (xy 3.302 -0.635)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy 2.286 0) 
+            (xy 3.302 0)
+          ) 
+          (stroke 
+            (width 0.18) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        )
+      ) 
+      (symbol "SW_1_1" 
+        (pin passive line 
+          (at 0 6.35 270) 
+          (length 3.8862) 
+          (name "1" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at 0 -6.35 90) 
+          (length 3.8862) 
+          (name "2" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:Speaker" 
+      (pin_names 
+        (offset 0.65) hide
+      ) 
+      (in_bom yes) 
+      (on_board yes) 
+      (property "Reference" "LS" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Value" "4ohm / 3W" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "Speaker_0_1" 
+        (rectangle 
+          (start -3.81 3.81) 
+          (end 0 -3.81) 
+          (stroke 
+            (width .254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy 0 3.81) 
+            (xy 4.572 7.62) 
+            (xy 4.572 -7.62) 
+            (xy 0 -3.81)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        )
+      ) 
+      (symbol "Speaker_1_1" 
+        (pin passive line 
+          (at -10.16 2.54 0) 
+          (length 6.35) 
+          (name "+" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        ) 
+        (pin passive line 
+          (at -10.16 -2.54 0) 
+          (length 6.35) 
+          (name "-" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "2" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:V5" 
+      (power) 
+      (pin_names 
+        (offset 0.65) hide
+      ) 
+      (pin_numbers hide) 
+      (in_bom no) 
+      (on_board no) 
+      (property "Reference" "#PWR" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Value" "+5V" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "V5_0_1" 
+        (polyline 
+          (pts 
+            (xy 0 0) 
+            (xy 0 2.54)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy -2.54 2.54) 
+            (xy 2.54 2.54)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        )
+      ) 
+      (symbol "V5_1_1" 
+        (pin power_in line 
+          (at 0 0 90) 
+          (length 0) hide 
+          (name "+5V" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:V33" 
+      (power) 
+      (pin_names 
+        (offset 0.65) hide
+      ) 
+      (pin_numbers hide) 
+      (in_bom no) 
+      (on_board no) 
+      (property "Reference" "#PWR" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Value" "+3V3" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "V33_0_1" 
+        (polyline 
+          (pts 
+            (xy 0 0) 
+            (xy 0 2.54)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy -2.54 2.54) 
+            (xy 2.54 2.54)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        )
+      ) 
+      (symbol "V33_1_1" 
+        (pin power_in line 
+          (at 0 0 90) 
+          (length 0) hide 
+          (name "+3V3" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    ) 
+    (symbol "EdgeBot:GND" 
+      (power) 
+      (pin_names 
+        (offset 0.65) hide
+      ) 
+      (pin_numbers hide) 
+      (in_bom no) 
+      (on_board no) 
+      (property "Reference" "#PWR" 
+        (id 0) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Value" "GND" 
+        (id 1) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          )
+        )
+      ) 
+      (property "Footprint" "" 
+        (id 2) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (property "Datasheet" "" 
+        (id 3) 
+        (at 0 0 0) 
+        (effects 
+          (font 
+            (size 1.27 1.27)
+          ) hide
+        )
+      ) 
+      (symbol "GND_0_1" 
+        (polyline 
+          (pts 
+            (xy 0 0) 
+            (xy 0 -2.032)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy -2.54 -2.032) 
+            (xy 2.54 -2.032)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy -1.651 -2.794) 
+            (xy 1.651 -2.794)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        ) 
+        (polyline 
+          (pts 
+            (xy -0.762 -3.556) 
+            (xy 0.762 -3.556)
+          ) 
+          (stroke 
+            (width 0.254) 
+            (type default)
+          ) 
+          (fill 
+            (type none)
+          )
+        )
+      ) 
+      (symbol "GND_1_1" 
+        (pin power_in line 
+          (at 0 0 270) 
+          (length 0) hide 
+          (name "GND" 
+            (effects 
+              (font 
+                (size 1.27 1.27)
+              )
+            )
+          ) 
+          (number "1" 
+            (effects 
+              (font 
+                (size 1.0 1.0)
+              )
+            )
+          )
+        )
+      )
+    )
+  ) 
+  (text "EDGE AI VOICE ASSISTANT" 
+    (at 12.7 10.16 0) 
+    (effects 
+      (font 
+        (size 3.1 3.1) bold
+      ) 
+      (justify left top)
+    ) 
+    (uuid "bcc19de0-b38a-4535-a8ba-f68cb6b09678")
+  ) 
+  (text "REV B  |  ESP32-S3 N16R8  |  HTTP / Wi-Fi LAN" 
+    (at 12.7 17.78 0) 
+    (effects 
+      (font 
+        (size 1.5 1.5)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "c6f84cdb-37b1-4f87-a4d1-761a8d9e641f")
+  ) 
+  (text "SCHEMATIC  /  A3" 
+    (at 403.86 12.7 0) 
+    (effects 
+      (font 
+        (size 1.7 1.7) bold
+      )
+    ) 
+    (uuid "1280840e-b4e7-44c4-b3d2-f5e557eb2d8c")
+  ) 
+  (polyline 
+    (pts 
+      (xy 12.7 30.48) 
+      (xy 129.54 30.48)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "4e5635ce-dede-4641-8953-f9caf7b50f39")
+  ) 
+  (polyline 
+    (pts 
+      (xy 129.54 30.48) 
+      (xy 129.54 142.24)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "8ff71f8b-f76b-4e7f-81cb-63b64252ab42")
+  ) 
+  (polyline 
+    (pts 
+      (xy 129.54 142.24) 
+      (xy 12.7 142.24)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "9b2dc7b5-7cfa-4742-b93f-0c0bb97e72ec")
+  ) 
+  (polyline 
+    (pts 
+      (xy 12.7 142.24) 
+      (xy 12.7 30.48)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "f656fa7d-fcca-4e0c-8317-91d1b290e878")
+  ) 
+  (text "KHỐI NGUỒN 5V" 
+    (at 71.12 39.37 0) 
+    (effects 
+      (font 
+        (size 2.45 2.45) bold
+      )
+    ) 
+    (uuid "b3fd4ccc-c4d6-4348-86a0-36b39585f4a2")
+  ) 
+  (polyline 
+    (pts 
+      (xy 134.62 30.48) 
+      (xy 243.84 30.48)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "d8d4dc9a-d391-4eb2-91b3-698371e88006")
+  ) 
+  (polyline 
+    (pts 
+      (xy 243.84 30.48) 
+      (xy 243.84 142.24)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "693ac04f-6f81-4156-8ea7-d715ca8a16c8")
+  ) 
+  (polyline 
+    (pts 
+      (xy 243.84 142.24) 
+      (xy 134.62 142.24)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "4360e6f5-88d9-4930-bef2-4963a740554f")
+  ) 
+  (polyline 
+    (pts 
+      (xy 134.62 142.24) 
+      (xy 134.62 30.48)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "bd62a7ff-87cc-4aa1-9273-69824a28ee10")
+  ) 
+  (text "NÚT BẤM ĐIỀU KHIỂN" 
+    (at 189.23 39.37 0) 
+    (effects 
+      (font 
+        (size 2.45 2.45) bold
+      )
+    ) 
+    (uuid "1531d4a7-25d2-46eb-a4b3-5144fdd3e14a")
+  ) 
+  (polyline 
+    (pts 
+      (xy 248.92 30.48) 
+      (xy 406.4 30.48)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "9fb282c6-c975-4c74-b890-f2cd515ba300")
+  ) 
+  (polyline 
+    (pts 
+      (xy 406.4 30.48) 
+      (xy 406.4 142.24)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "fbd1037c-d671-40c8-b3f8-cdfce9c3102d")
+  ) 
+  (polyline 
+    (pts 
+      (xy 406.4 142.24) 
+      (xy 248.92 142.24)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "3d3d0a30-fb04-4373-824d-1432148e60ab")
+  ) 
+  (polyline 
+    (pts 
+      (xy 248.92 142.24) 
+      (xy 248.92 30.48)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "61fb428d-f543-404a-9dbc-062e8f915f4f")
+  ) 
+  (text "KHỐI ĐIỀU KHIỂN" 
+    (at 327.66 39.37 0) 
+    (effects 
+      (font 
+        (size 2.45 2.45) bold
+      )
+    ) 
+    (uuid "fc96700f-591b-4ea1-8534-defa78360065")
+  ) 
+  (polyline 
+    (pts 
+      (xy 12.7 149.86) 
+      (xy 129.54 149.86)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "70ac6e8d-d92c-4e62-a763-25d74995405f")
+  ) 
+  (polyline 
+    (pts 
+      (xy 129.54 149.86) 
+      (xy 129.54 264.16)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "c160e61d-731f-4903-977f-a5ad8352c23f")
+  ) 
+  (polyline 
+    (pts 
+      (xy 129.54 264.16) 
+      (xy 12.7 264.16)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "139f36d3-5e60-48c0-838c-3a346c00933a")
+  ) 
+  (polyline 
+    (pts 
+      (xy 12.7 264.16) 
+      (xy 12.7 149.86)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "d582f945-7231-4780-81b6-7f1e9329de1f")
+  ) 
+  (text "KHỐI MICROPHONE INMP441" 
+    (at 71.12 158.75 0) 
+    (effects 
+      (font 
+        (size 2.45 2.45) bold
+      )
+    ) 
+    (uuid "df3ca537-ed43-4cd7-99e1-48f310e68173")
+  ) 
+  (polyline 
+    (pts 
+      (xy 134.62 149.86) 
+      (xy 269.24 149.86)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "2aa6121d-e132-49ad-ad16-1704d96774f0")
+  ) 
+  (polyline 
+    (pts 
+      (xy 269.24 149.86) 
+      (xy 269.24 264.16)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "80129689-9a2f-4358-8dc3-d38465ea6b66")
+  ) 
+  (polyline 
+    (pts 
+      (xy 269.24 264.16) 
+      (xy 134.62 264.16)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "f0b5e271-00af-49a2-8646-092c41251217")
+  ) 
+  (polyline 
+    (pts 
+      (xy 134.62 264.16) 
+      (xy 134.62 149.86)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "2e2aa210-5b3b-43b1-bcd9-757142aec3e2")
+  ) 
+  (text "KHỐI LOA MAX98357A" 
+    (at 201.93 158.75 0) 
+    (effects 
+      (font 
+        (size 2.45 2.45) bold
+      )
+    ) 
+    (uuid "5537ad3b-1ce2-4136-9904-225ec70a6e3f")
+  ) 
+  (polyline 
+    (pts 
+      (xy 274.32 149.86) 
+      (xy 406.4 149.86)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "d3d4705e-facc-40a1-8523-200a38e78003")
+  ) 
+  (polyline 
+    (pts 
+      (xy 406.4 149.86) 
+      (xy 406.4 264.16)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "bfc26e46-798f-4188-a853-dd165cfed3d3")
+  ) 
+  (polyline 
+    (pts 
+      (xy 406.4 264.16) 
+      (xy 274.32 264.16)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "5ec3cf0f-4b88-44b2-b47d-36d79f3f965e")
+  ) 
+  (polyline 
+    (pts 
+      (xy 274.32 264.16) 
+      (xy 274.32 149.86)
+    ) 
+    (stroke 
+      (width 0.7) 
+      (type solid) 
+      (color 110 18 25 1)
+    ) 
+    (uuid "80e82572-cb7c-4af6-9059-9d1ae8cd3cad")
+  ) 
+  (text "MÀN HÌNH OLED I2C" 
+    (at 340.36 158.75 0) 
+    (effects 
+      (font 
+        (size 2.45 2.45) bold
+      )
+    ) 
+    (uuid "a0531c7f-45f2-4d10-a578-37e24b230c9f")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:USB_C_5V_Sink") 
+    (at 40.64 78.74 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "877b99f4-0b6c-44b0-8a50-23684a2c465a") 
+    (property "Reference" "J2" 
+      (id 0) 
+      (at 40.64 68.072 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "USB-C 5V SINK" 
+      (id 1) 
+      (at 40.64 89.154 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 40.64 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 40.64 78.74 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "VBUS" 
+      (uuid "3ffd6ea4-8271-46b8-9b06-3e20cbbb4453")
+    ) 
+    (pin "GND" 
+      (uuid "303c4c20-5db2-4681-9bfa-15379b9905d4")
+    )
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:C_Polarized") 
+    (at 99.06 91.44 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "28209e1e-6503-41d4-ba14-3b70ec1c6602") 
+    (property "Reference" "C1" 
+      (id 0) 
+      (at 111.76 87.63 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "470uF/16V DNP" 
+      (id 1) 
+      (at 113.792 95.25 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 99.06 91.44 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 99.06 91.44 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "9c0d887e-0d3e-4669-9c04-83c0190c46da")
+    ) 
+    (pin "2" 
+      (uuid "3d67d1cb-786e-4170-b55f-0f996ae722ad")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 58.42 76.2) 
+      (xy 99.06 76.2)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "52f692ce-505a-49bd-9cf6-3557929ce24d")
+  ) 
+  (wire 
+    (pts 
+      (xy 99.06 76.2) 
+      (xy 99.06 85.09)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "5a179c3b-e082-49a3-a4ec-6866a51ce911")
+  ) 
+  (wire 
+    (pts 
+      (xy 99.06 76.2) 
+      (xy 99.06 60.96)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "6c82f5c3-289b-47ba-b69f-ab9ce94434aa")
+  ) 
+  (junction 
+    (at 99.06 76.2) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "b46030e7-ae8a-492e-9b37-8205d7dd57f1")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:V5") 
+    (at 99.06 60.96 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "a78afc0a-f8cc-4085-a33b-995542216361") 
+    (property "Reference" "#PWR001" 
+      (id 0) 
+      (at 99.06 60.96 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "+5V" 
+      (id 1) 
+      (at 99.06 57.6072 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 99.06 60.96 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 99.06 60.96 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "4d302809-f7ef-49fa-a309-8643ad55a10e")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 58.42 81.28) 
+      (xy 68.58 81.28)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "f6ed3b68-eb94-493c-802a-4d7ab19cc0da")
+  ) 
+  (wire 
+    (pts 
+      (xy 68.58 81.28) 
+      (xy 68.58 114.3)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "9899abf3-ed85-4a65-b004-84d7e8e60e9f")
+  ) 
+  (wire 
+    (pts 
+      (xy 68.58 114.3) 
+      (xy 99.06 114.3)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "3cdf6b32-28d8-4cbd-8b90-9b722b2af0c7")
+  ) 
+  (wire 
+    (pts 
+      (xy 99.06 114.3) 
+      (xy 99.06 97.79)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "a62375f1-c97e-4846-aa76-3d00e1327f88")
+  ) 
+  (wire 
+    (pts 
+      (xy 99.06 114.3) 
+      (xy 99.06 119.38)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "7a0bf60c-d656-4027-bb3b-690e51151608")
+  ) 
+  (junction 
+    (at 99.06 114.3) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "e276332d-91e6-47fc-a4b4-713f3d42445d")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 99.06 119.38 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "0537ccb5-30c8-4caa-9bf9-856979f8577a") 
+    (property "Reference" "#PWR002" 
+      (id 0) 
+      (at 99.06 119.38 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 99.06 124.333 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 99.06 119.38 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 99.06 119.38 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "820c7087-33f9-4e0a-9993-9fa285957e1e")
+    )
+  ) 
+  (text "Pin Samsung EB-P3401: USB-C 5V/3A." 
+    (at 17.78 50.8 0) 
+    (effects 
+      (font 
+        (size 1.4 1.4)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "71990db1-a630-4d51-bad5-fe6146f5bec7")
+  ) 
+  (text "J2: breakout 5V-only, Rd CC1/CC2 = 5.1k." 
+    (at 17.78 55.88 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "a462d97c-f62b-4509-9221-defdd2619334")
+  ) 
+  (text "C1: tùy chọn, kiểm tra dòng khởi động." 
+    (at 17.78 129.54 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "3f4853dd-20d1-4462-b02c-84d25e5d7577")
+  ) 
+  (text "Không cấp nguồn USB PC đồng thời." 
+    (at 17.78 134.62 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "1312656b-1e4a-448a-b14c-474336af54d1")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:R") 
+    (at 152.4 76.2 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "ff685d08-d574-47bf-9d02-611d241c7723") 
+    (property "Reference" "R4" 
+      (id 0) 
+      (at 160.02 73.66 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "10k" 
+      (id 1) 
+      (at 160.02 78.74 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 152.4 76.2 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 152.4 76.2 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "1525aa07-14e7-4ab1-a07c-8a240918923f")
+    ) 
+    (pin "2" 
+      (uuid "f54cbd01-f1aa-4d5a-95db-6ca36f398a20")
+    )
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:SW") 
+    (at 152.4 104.14 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "7ca81859-aaaf-4609-bff3-7cb1996945bf") 
+    (property "Reference" "SW1" 
+      (id 0) 
+      (at 161.29 101.6 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "TALK" 
+      (id 1) 
+      (at 161.29 106.68 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 152.4 104.14 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 152.4 104.14 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "812ab8f4-8233-4b50-9b9e-cfa296bfbb74")
+    ) 
+    (pin "2" 
+      (uuid "40c4173d-dd34-44b3-b0a8-d7d1ba166d5c")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 63.5) 
+      (xy 152.4 69.85)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "b4d03cd3-7c65-49b3-b50d-01c5a77896bd")
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 82.55) 
+      (xy 152.4 88.9)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "5be34ebd-0992-41f4-a716-fa9baacdb5cc")
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 88.9) 
+      (xy 152.4 97.79)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "0b1ff435-9882-4b1e-84ec-d0682bc44478")
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 88.9) 
+      (xy 153.67 88.9)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "c88dfd4b-08ba-4e13-b736-d334bd956ad9")
+  ) 
+  (junction 
+    (at 152.4 88.9) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "216f5d44-7430-4805-acb9-23d27ec05e75")
+  ) 
+  (label "BTN_TALK" 
+    (at 153.67 88.9 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "6265a81b-3f03-4ead-885f-6f0ff2380f35")
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 110.49) 
+      (xy 152.4 119.38)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "c329ed44-6fb9-4010-8158-ee3dfeac365b")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:R") 
+    (at 187.96 76.2 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "42aacb00-b899-4cb4-ad42-020d935958bf") 
+    (property "Reference" "R5" 
+      (id 0) 
+      (at 195.58 73.66 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "10k" 
+      (id 1) 
+      (at 195.58 78.74 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 187.96 76.2 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 187.96 76.2 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "a0e7cd94-8227-43a7-b8ae-544327d9b0fb")
+    ) 
+    (pin "2" 
+      (uuid "8b949f22-13fe-42e4-86a1-bb17e64067b6")
+    )
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:SW") 
+    (at 187.96 104.14 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "974d3220-29ec-44bb-a930-c77d889b0cee") 
+    (property "Reference" "SW2" 
+      (id 0) 
+      (at 196.85 101.6 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "VOL +" 
+      (id 1) 
+      (at 196.85 106.68 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 187.96 104.14 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 187.96 104.14 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "762ceef1-bf5e-465e-8390-121ed502f5f5")
+    ) 
+    (pin "2" 
+      (uuid "8809105c-9545-4158-8c59-5494dd93256f")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 187.96 63.5) 
+      (xy 187.96 69.85)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "b23caff8-494a-4a01-8c81-4f89395c689e")
+  ) 
+  (wire 
+    (pts 
+      (xy 187.96 82.55) 
+      (xy 187.96 88.9)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "fa772516-9158-487a-b312-6f18ef741307")
+  ) 
+  (wire 
+    (pts 
+      (xy 187.96 88.9) 
+      (xy 187.96 97.79)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "1000a001-c361-4dee-bc8b-cd3769beacbd")
+  ) 
+  (wire 
+    (pts 
+      (xy 187.96 88.9) 
+      (xy 189.23 88.9)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "61192f8a-f025-45ae-96a5-4aab03f4c92b")
+  ) 
+  (junction 
+    (at 187.96 88.9) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "614ab710-5a8b-4af9-ae54-9b29ded19691")
+  ) 
+  (label "BTN_VOL_UP" 
+    (at 189.23 88.9 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "b4ab6d06-b527-4aa8-a576-96da6de76391")
+  ) 
+  (wire 
+    (pts 
+      (xy 187.96 110.49) 
+      (xy 187.96 119.38)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "ab042d6d-b2fd-4a7a-bcef-014e2c070234")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:R") 
+    (at 223.52 76.2 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "78cb2d1a-d4ae-4e8a-aaab-9877d50e4cb5") 
+    (property "Reference" "R6" 
+      (id 0) 
+      (at 231.14 73.66 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "10k" 
+      (id 1) 
+      (at 231.14 78.74 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 223.52 76.2 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 223.52 76.2 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "8c81b7c1-a251-4ca7-887c-17a7e412f37e")
+    ) 
+    (pin "2" 
+      (uuid "84c3e209-4379-4f57-9aa4-1307451638d1")
+    )
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:SW") 
+    (at 223.52 104.14 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "daac61d9-8af5-4b85-aa8f-5ef7d42466bf") 
+    (property "Reference" "SW3" 
+      (id 0) 
+      (at 232.41 101.6 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "VOL -" 
+      (id 1) 
+      (at 232.41 106.68 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 223.52 104.14 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 223.52 104.14 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "0619553f-8c7a-4fed-9d88-143a0747a10b")
+    ) 
+    (pin "2" 
+      (uuid "866f2751-d21b-4fd0-a5d2-19a4d6eaadb6")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 223.52 63.5) 
+      (xy 223.52 69.85)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "4d06070e-d7d2-4818-8735-337666c88cf1")
+  ) 
+  (wire 
+    (pts 
+      (xy 223.52 82.55) 
+      (xy 223.52 88.9)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "2006c474-8610-4e98-9aaf-b030fd2c8372")
+  ) 
+  (wire 
+    (pts 
+      (xy 223.52 88.9) 
+      (xy 223.52 97.79)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "efa74faa-9d54-404e-b32c-2d2c172bb180")
+  ) 
+  (wire 
+    (pts 
+      (xy 223.52 88.9) 
+      (xy 224.79 88.9)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "17a9723b-4a09-4b0f-86e3-5d2f9c484810")
+  ) 
+  (junction 
+    (at 223.52 88.9) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "7c2b72d4-1356-4eaa-820d-7da652265d38")
+  ) 
+  (label "BTN_VOL_DOWN" 
+    (at 224.79 88.9 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "0498cd47-b507-43af-a54a-7dd6e2f18eb0")
+  ) 
+  (wire 
+    (pts 
+      (xy 223.52 110.49) 
+      (xy 223.52 119.38)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "090deb24-cd92-459f-8c82-5d652735f017")
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 63.5) 
+      (xy 187.96 63.5)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "dbec4fd6-1b06-4cbd-95fc-aa2acc14a9e3")
+  ) 
+  (wire 
+    (pts 
+      (xy 187.96 63.5) 
+      (xy 223.52 63.5)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "3309c3da-ccc8-4441-80cc-5a0479558a33")
+  ) 
+  (wire 
+    (pts 
+      (xy 187.96 63.5) 
+      (xy 187.96 54.61)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "f0e4c075-1a02-432c-8829-f66eacd32511")
+  ) 
+  (junction 
+    (at 187.96 63.5) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "76fbc29a-95cc-434c-ac0f-35986cfe9263")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:V33") 
+    (at 187.96 54.61 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "f6891083-7dd8-46c3-885c-8a8658a5f5dc") 
+    (property "Reference" "#PWR003" 
+      (id 0) 
+      (at 187.96 54.61 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "+3V3" 
+      (id 1) 
+      (at 187.96 51.2572 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 187.96 54.61 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 187.96 54.61 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "1a74b225-abd7-4282-9373-a73c9c77e519")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 119.38) 
+      (xy 187.96 119.38)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "1b7edc15-a865-402e-bbd6-75d8c8abf52d")
+  ) 
+  (wire 
+    (pts 
+      (xy 187.96 119.38) 
+      (xy 223.52 119.38)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "6ceb25a4-388a-4571-b296-263b3cb61f66")
+  ) 
+  (wire 
+    (pts 
+      (xy 187.96 119.38) 
+      (xy 187.96 124.46)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "d932987b-f344-47b1-a6b2-2709adfbc6d3")
+  ) 
+  (junction 
+    (at 187.96 119.38) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "13669e0c-51c1-4134-9494-151a07993fea")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 187.96 124.46 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "30d5be80-6f5c-4cbc-9160-7d5556e828cd") 
+    (property "Reference" "#PWR004" 
+      (id 0) 
+      (at 187.96 124.46 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 187.96 129.413 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 187.96 124.46 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 187.96 124.46 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "0ff9db65-e3a4-43d1-82d5-0cace38afa84")
+    )
+  ) 
+  (text "Active-low. R4–R6 kéo lên 3.3V." 
+    (at 139.7 132.08 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "c9fad257-ee95-4492-b1f8-db996aeb6c66")
+  ) 
+  (text "Lọc dội phím 20–50 ms bằng firmware." 
+    (at 139.7 137.16 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "eeeb583c-626a-495e-bb4c-f679fb58b6b9")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:DevKit_N16R8") 
+    (at 327.66 87.63 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "f4e575e2-df27-4561-b4e7-c0f262f03638") 
+    (property "Reference" "U1" 
+      (id 0) 
+      (at 327.66 55.372 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "ESP32-S3 N16R8 DEVKIT" 
+      (id 1) 
+      (at 327.66 119.888 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 327.66 87.63 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 327.66 87.63 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "J1.1" 
+      (uuid "82870ee6-57c8-4123-815e-366ceeb2be93")
+    ) 
+    (pin "J1.2" 
+      (uuid "9d4839db-d011-497a-a018-2fd203d5079e")
+    ) 
+    (pin "J1.3" 
+      (uuid "ccdf6523-2727-4392-a763-61db914d1222")
+    ) 
+    (pin "J1.4" 
+      (uuid "d1496870-548e-42c7-9da9-d7d5c35e6f68")
+    ) 
+    (pin "J1.5" 
+      (uuid "940616d7-b1b7-43cb-b80c-7e8503d03001")
+    ) 
+    (pin "J1.6" 
+      (uuid "15b1cfc8-4477-4c10-a6cf-43fa6e5fb884")
+    ) 
+    (pin "J1.7" 
+      (uuid "b81c3a39-dbad-439e-84aa-942c6676ead2")
+    ) 
+    (pin "J1.8" 
+      (uuid "fd22f37d-e9c9-4a06-984d-a82955742fd8")
+    ) 
+    (pin "J1.9" 
+      (uuid "9d4f99ca-9470-45b9-b989-36ccbd798170")
+    ) 
+    (pin "J1.10" 
+      (uuid "11a2a85a-747f-4b40-8790-310c7a3b412d")
+    ) 
+    (pin "J1.11" 
+      (uuid "e133d46a-ad05-4221-8933-5b116add5174")
+    ) 
+    (pin "J1.12" 
+      (uuid "c318eb03-1a57-4865-a2ee-a6921997f578")
+    ) 
+    (pin "J1.13" 
+      (uuid "1eeef029-f447-451f-bee0-58f7381cbc86")
+    ) 
+    (pin "J1.14" 
+      (uuid "8a29fc33-ba1f-4c91-a612-eda9a2b6f054")
+    ) 
+    (pin "J1.15" 
+      (uuid "6b4a80da-86b0-4246-90f4-a086b54e6fff")
+    ) 
+    (pin "J1.16" 
+      (uuid "f6507e82-da7e-4800-8dde-8ab25e6d83a7")
+    ) 
+    (pin "J1.17" 
+      (uuid "885ffa20-fd35-4116-ae28-9ff2a1173eb5")
+    ) 
+    (pin "J1.18" 
+      (uuid "b87b9eec-8ce6-458a-9169-54e6bbacb989")
+    ) 
+    (pin "J1.19" 
+      (uuid "c5f0c7a0-06b6-4978-abf9-7aa40d1d088f")
+    ) 
+    (pin "J1.20" 
+      (uuid "d0c8ecb2-717c-447b-819e-eeae455dd907")
+    ) 
+    (pin "J1.21" 
+      (uuid "f4a647a1-f14d-4c40-926e-32c4a7b9bb3a")
+    ) 
+    (pin "J1.22" 
+      (uuid "cb76991e-a0b5-4f2e-8653-6eeb8ccee6c7")
+    ) 
+    (pin "J3.1" 
+      (uuid "5b0a3589-98fd-4914-b360-65aa277fc8bc")
+    ) 
+    (pin "J3.2" 
+      (uuid "0be1f439-0f0b-445f-858d-dad5c4fc9af3")
+    ) 
+    (pin "J3.3" 
+      (uuid "22ea4ef7-99b8-4182-b56a-493a17f744f1")
+    ) 
+    (pin "J3.4" 
+      (uuid "8ee9d105-5af1-4ab1-b1ea-27ce497024da")
+    ) 
+    (pin "J3.5" 
+      (uuid "a85d7915-9bfa-4a3a-a26c-33e433c52188")
+    ) 
+    (pin "J3.6" 
+      (uuid "844b6e11-d2b7-4552-a944-4aacbb515fd1")
+    ) 
+    (pin "J3.7" 
+      (uuid "f66af30a-5399-4c82-b63b-cc26bd01b1d4")
+    ) 
+    (pin "J3.8" 
+      (uuid "ce92ff1e-d6d3-4c70-adfd-857b74bfe1a2")
+    ) 
+    (pin "J3.9" 
+      (uuid "4869c407-ad7a-4456-99a5-e69a68c321a6")
+    ) 
+    (pin "J3.10" 
+      (uuid "8d702f21-b351-4f54-9c95-42150b4bd956")
+    ) 
+    (pin "J3.11" 
+      (uuid "5cf1a876-a955-4d6e-af78-d4d30589f991")
+    ) 
+    (pin "J3.12" 
+      (uuid "3af0c47f-4d0e-4f1f-81fb-9450c08cc54b")
+    ) 
+    (pin "J3.13" 
+      (uuid "e09283d8-5307-4474-a83e-4b5b67873ddb")
+    ) 
+    (pin "J3.14" 
+      (uuid "2983679e-078f-4a78-8733-6dfb44894281")
+    ) 
+    (pin "J3.15" 
+      (uuid "5925b2a0-6d4f-49dc-9676-c54ebea4ea63")
+    ) 
+    (pin "J3.16" 
+      (uuid "053214d7-3f83-42bb-b05f-05744b3c37f7")
+    ) 
+    (pin "J3.17" 
+      (uuid "f9c1b6aa-6e85-4cc6-a8b0-be5a3534d372")
+    ) 
+    (pin "J3.18" 
+      (uuid "d0486aa9-d0f9-4784-b47d-f4214bd2269d")
+    ) 
+    (pin "J3.19" 
+      (uuid "3c18ef6f-742d-4d57-bcb2-eb815b9178a7")
+    ) 
+    (pin "J3.20" 
+      (uuid "a813f48a-6305-4317-a169-b569e67f52b5")
+    ) 
+    (pin "J3.21" 
+      (uuid "b4ca3cb2-e62c-4324-9a30-844c629f738e")
+    ) 
+    (pin "J3.22" 
+      (uuid "964f493b-0905-453c-95fa-fc0b0f9cd6af")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 297.18 60.96) 
+      (xy 276.86 60.96)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "6c9ce025-66a2-4096-8bab-143666762844")
+  ) 
+  (wire 
+    (pts 
+      (xy 276.86 60.96) 
+      (xy 276.86 53.34)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "9b2ce331-67b3-4260-b0ba-01e6b6f28e02")
+  ) 
+  (wire 
+    (pts 
+      (xy 297.18 63.5) 
+      (xy 276.86 63.5)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "a7008a4e-9d9d-4166-9a7f-154509b6b403")
+  ) 
+  (wire 
+    (pts 
+      (xy 276.86 63.5) 
+      (xy 276.86 60.96)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "ffe84446-9433-46b1-83a7-4f9945638208")
+  ) 
+  (junction 
+    (at 276.86 60.96) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "73eabcce-0841-4853-9564-5fa0bd5f45d8")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:V33") 
+    (at 276.86 53.34 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "40a1a7d1-641b-4f5f-9da4-3dcc8e6b86af") 
+    (property "Reference" "#PWR005" 
+      (id 0) 
+      (at 276.86 53.34 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "+3V3" 
+      (id 1) 
+      (at 276.86 49.9872 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 276.86 53.34 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 276.86 53.34 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "199231f3-84be-4435-8906-9a5ee4bdb6bc")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 68.58) 
+      (xy 297.18 68.58)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "e49f82fa-12ca-4ac8-8ac4-8eee870b5406")
+  ) 
+  (label "MIC_BCLK" 
+    (at 256.54 68.58 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "d2a31509-a331-4cb1-80d5-77a9d0fe51f0")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 71.12) 
+      (xy 297.18 71.12)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "32c2322a-1574-47e2-9ec4-7db0b1982240")
+  ) 
+  (label "MIC_WS" 
+    (at 256.54 71.12 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "b1350e6b-1f3b-4520-9ef0-f10df6517041")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 73.66) 
+      (xy 297.18 73.66)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "b2462faf-f102-4795-bd64-f9a9ee470ecb")
+  ) 
+  (label "MIC_SD" 
+    (at 256.54 73.66 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "d1ca5d34-8bf8-4d37-aa8f-9d22f675aa7b")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 76.2) 
+      (xy 297.18 76.2)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "21744382-71f8-4a51-a8f2-86bee127f52d")
+  ) 
+  (label "AMP_BCLK" 
+    (at 256.54 76.2 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "f19c9403-f23c-42ad-857e-d4c290d2d8ea")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 78.74) 
+      (xy 297.18 78.74)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "6b96d129-1cf7-4f97-a0d2-cbb60db82c0d")
+  ) 
+  (label "AMP_LRCLK" 
+    (at 256.54 78.74 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "5b83f300-f660-4aeb-aec0-6a50fd636ba7")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 81.28) 
+      (xy 297.18 81.28)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "d0909312-1d3e-41d9-a753-154fb70f88cb")
+  ) 
+  (label "AMP_DIN" 
+    (at 256.54 81.28 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "66f4f6c0-fedb-4a3b-9a47-8c0b2f6c0429")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 83.82) 
+      (xy 297.18 83.82)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "85179da0-7a1e-46f1-a9bb-daa140c94258")
+  ) 
+  (label "BTN_TALK" 
+    (at 256.54 83.82 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "e59f660d-c29e-4448-a4bb-60e96a49c0f6")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 86.36) 
+      (xy 297.18 86.36)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "65f198eb-8b11-467d-aab9-27952f8e0b55")
+  ) 
+  (label "BTN_VOL_UP" 
+    (at 256.54 86.36 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "64bb29a7-e0c0-4d9d-af2c-84fcd466b037")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 101.6) 
+      (xy 297.18 101.6)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "f9adb456-7dcf-40bd-a858-bfce8dea9334")
+  ) 
+  (label "I2C_SDA" 
+    (at 256.54 101.6 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "af0dd8fb-f6ee-4588-b3b8-6ef32fee5121")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 104.14) 
+      (xy 297.18 104.14)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "a0123c09-8aca-44c0-a088-70f73964d38e")
+  ) 
+  (label "I2C_SCL" 
+    (at 256.54 104.14 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "8097b631-715a-4c5c-853d-71eeba9d531f")
+  ) 
+  (wire 
+    (pts 
+      (xy 256.54 106.68) 
+      (xy 297.18 106.68)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "bfde8574-2b29-41bc-b140-ab86d5dd9170")
+  ) 
+  (label "BTN_VOL_DOWN" 
+    (at 256.54 106.68 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "d2499369-02c5-48e6-9288-66ae1bb9f4d2")
+  ) 
+  (wire 
+    (pts 
+      (xy 297.18 111.76) 
+      (xy 274.32 111.76)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "9fabc954-118b-4663-a2ac-1b3c854ef75a")
+  ) 
+  (wire 
+    (pts 
+      (xy 274.32 111.76) 
+      (xy 274.32 119.38)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "c6a1e7d5-3c00-4bdb-abaf-7994a29d63f8")
+  ) 
+  (wire 
+    (pts 
+      (xy 274.32 119.38) 
+      (xy 261.62 119.38)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "fc9cdaa6-cf34-476e-9bac-a8037bc40036")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:V5") 
+    (at 261.62 119.38 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "d378ff17-6d10-49fb-8333-5c960a829050") 
+    (property "Reference" "#PWR006" 
+      (id 0) 
+      (at 261.62 119.38 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "+5V" 
+      (id 1) 
+      (at 261.62 116.0272 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 261.62 119.38 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 261.62 119.38 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "dbe74082-8a23-49d8-8eb8-a34a7b6c12ab")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 297.18 114.3) 
+      (xy 281.94 114.3)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "2ba5a798-2d30-4f5a-8b88-2f497f0dc0d5")
+  ) 
+  (wire 
+    (pts 
+      (xy 281.94 114.3) 
+      (xy 281.94 121.92)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "5d2a7603-e085-44fc-8dc7-00f8e1eafc8b")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 281.94 121.92 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "56decfc5-0b4c-434d-abf4-10c54131c98c") 
+    (property "Reference" "#PWR007" 
+      (id 0) 
+      (at 281.94 121.92 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 281.94 126.873 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 281.94 121.92 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 281.94 121.92 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "d0dceed7-be2d-4bd2-ac2e-ebdee77ca1c4")
+    )
+  ) 
+  (no_connect 
+    (at 297.18 66.04) 
+    (uuid "0d527c0b-641e-4cce-a479-01f477e908e5")
+  ) 
+  (no_connect 
+    (at 297.18 88.9) 
+    (uuid "a9f0880c-d63a-4687-a550-29b499ebbfed")
+  ) 
+  (no_connect 
+    (at 297.18 91.44) 
+    (uuid "b9e86e25-9c5c-488a-8760-a6493169a522")
+  ) 
+  (no_connect 
+    (at 297.18 93.98) 
+    (uuid "344ae769-e25d-4466-a993-cff73fa8c967")
+  ) 
+  (no_connect 
+    (at 297.18 96.52) 
+    (uuid "ceb70e6d-ec72-476e-a317-1e2a5d846a08")
+  ) 
+  (no_connect 
+    (at 297.18 99.06) 
+    (uuid "e449e94b-4828-4306-b2e1-199925155427")
+  ) 
+  (no_connect 
+    (at 297.18 109.22) 
+    (uuid "fc85da8d-536a-43ae-9d5f-d60761bbcec1")
+  ) 
+  (wire 
+    (pts 
+      (xy 358.14 60.96) 
+      (xy 381 60.96)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "6d13314f-7cd9-43cb-85b2-aa22d837c600")
+  ) 
+  (wire 
+    (pts 
+      (xy 381 60.96) 
+      (xy 381 66.04)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "78bb1c98-3c9d-4c8f-97cb-122f710f7f05")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 381 66.04 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "ea02f5dd-9767-4a50-88f8-fd7d6b9e9a50") 
+    (property "Reference" "#PWR008" 
+      (id 0) 
+      (at 381 66.04 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 381 70.993 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 381 66.04 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 381 66.04 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "bd30dbee-122e-40a4-a39f-2b32e114f3f8")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 358.14 111.76) 
+      (xy 381 111.76)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "9e3aa8b3-b6f3-4926-80a4-dec75ff37b31")
+  ) 
+  (wire 
+    (pts 
+      (xy 381 111.76) 
+      (xy 381 114.3)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "9e5ab4e3-0f98-440b-aae4-9564d8bdc480")
+  ) 
+  (wire 
+    (pts 
+      (xy 358.14 114.3) 
+      (xy 381 114.3)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "d5a77ba1-096f-481b-be41-f8ec1337bfd9")
+  ) 
+  (wire 
+    (pts 
+      (xy 381 114.3) 
+      (xy 381 121.92)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "2ccecdaa-ac44-412c-ac15-2e33417e0422")
+  ) 
+  (junction 
+    (at 381 114.3) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "b90cba20-2f18-44ad-a475-78652094fb35")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 381 121.92 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "4adb51cd-65de-4009-aee9-6b72299170ab") 
+    (property "Reference" "#PWR009" 
+      (id 0) 
+      (at 381 121.92 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 381 126.873 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 381 121.92 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 381 121.92 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "34d914ca-03aa-4fba-b57e-abadecd75fa8")
+    )
+  ) 
+  (no_connect 
+    (at 358.14 63.5) 
+    (uuid "da91b65a-03fc-43c9-bc97-8b613dd677c2")
+  ) 
+  (no_connect 
+    (at 358.14 66.04) 
+    (uuid "33d0754c-0ea8-41a1-9e3e-bf5af8746f01")
+  ) 
+  (no_connect 
+    (at 358.14 68.58) 
+    (uuid "35e7e4ee-9e7d-4e25-8842-9b9c5768e624")
+  ) 
+  (no_connect 
+    (at 358.14 71.12) 
+    (uuid "87cf26de-a9e8-46d1-b303-a8c7be982c60")
+  ) 
+  (no_connect 
+    (at 358.14 73.66) 
+    (uuid "66b425e0-3fd2-4f0e-9e2b-fafc7b99b4ca")
+  ) 
+  (no_connect 
+    (at 358.14 76.2) 
+    (uuid "30389fa1-2ea0-4dbb-932b-51288e89c3ce")
+  ) 
+  (no_connect 
+    (at 358.14 78.74) 
+    (uuid "c1086268-256f-4f08-a968-365e2b08dbc5")
+  ) 
+  (no_connect 
+    (at 358.14 81.28) 
+    (uuid "5ae2d880-0e97-42ca-9b31-d2c409d8937c")
+  ) 
+  (no_connect 
+    (at 358.14 83.82) 
+    (uuid "90e15147-9fd0-4fdd-a970-f1cf4e69b6c9")
+  ) 
+  (no_connect 
+    (at 358.14 86.36) 
+    (uuid "2b6037d7-ebf0-4d77-8220-8e02a4a2356d")
+  ) 
+  (no_connect 
+    (at 358.14 88.9) 
+    (uuid "3a0c46c6-24a0-4da1-a6f3-8549f608b867")
+  ) 
+  (no_connect 
+    (at 358.14 91.44) 
+    (uuid "415c1aa2-2529-47a1-a30a-9b72c67ddc30")
+  ) 
+  (no_connect 
+    (at 358.14 93.98) 
+    (uuid "90524877-ab56-4149-8e28-8e8fda81e338")
+  ) 
+  (no_connect 
+    (at 358.14 96.52) 
+    (uuid "a884849a-e962-41d8-899a-597e72897365")
+  ) 
+  (no_connect 
+    (at 358.14 99.06) 
+    (uuid "fd7192bb-31bd-4b77-bcc3-d72ac83671a4")
+  ) 
+  (no_connect 
+    (at 358.14 101.6) 
+    (uuid "58ff939e-b2e1-4166-b5b7-877bfe490472")
+  ) 
+  (no_connect 
+    (at 358.14 104.14) 
+    (uuid "c45b6422-8d29-4a96-805b-4e7c9ff6f242")
+  ) 
+  (no_connect 
+    (at 358.14 106.68) 
+    (uuid "6867d29f-df09-40d9-8132-0911db63cce3")
+  ) 
+  (no_connect 
+    (at 358.14 109.22) 
+    (uuid "eecce4d7-497b-4400-bd38-c0cc48534b1c")
+  ) 
+  (text "J1/J3: theo header DevKitC-1." 
+    (at 254 129.54 0) 
+    (effects 
+      (font 
+        (size 1.3 1.3)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "07b14546-a57d-4668-82ff-9b98fda50ba6")
+  ) 
+  (text "GPIO35/36/37 dành cho bộ nhớ octal (không dùng)." 
+    (at 254 134.62 0) 
+    (effects 
+      (font 
+        (size 1.3 1.3)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "64065b77-9d46-4d92-88f8-6f08d0a44ccf")
+  ) 
+  (text "Đối chiếu tên chân thực tế trước khi vẽ footprint." 
+    (at 254 138.43 0) 
+    (effects 
+      (font 
+        (size 1.25 1.25)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "db5b3451-001a-43da-a931-09d71e57df67")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:INMP441_Module") 
+    (at 73.66 208.28 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "409ebf12-ad2c-4aad-8ca8-d73bb119d322") 
+    (property "Reference" "U2" 
+      (id 0) 
+      (at 83.82 192.278 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "INMP441" 
+      (id 1) 
+      (at 85.09 224.282 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 73.66 208.28 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 73.66 208.28 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "SCK" 
+      (uuid "6835cda2-ee66-4224-80b0-b29f377e668e")
+    ) 
+    (pin "WS" 
+      (uuid "438cf215-358e-498c-8fd1-438d4ee9b5cc")
+    ) 
+    (pin "SD" 
+      (uuid "28ca31fe-9423-4792-8578-73abc9839af8")
+    ) 
+    (pin "VDD" 
+      (uuid "618d422e-2ecc-4945-8717-6e2f02a2d807")
+    ) 
+    (pin "GND" 
+      (uuid "3ac3077c-732c-48ba-b448-66ae05dc57bc")
+    ) 
+    (pin "LR" 
+      (uuid "d78f4d8b-a4ca-4b42-a30a-f4a480d5b9f8")
+    )
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:C") 
+    (at 33.02 182.88 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "97acd06c-8920-4ec1-8436-ea661c44662e") 
+    (property "Reference" "C3" 
+      (id 0) 
+      (at 41.656 180.34 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "100nF" 
+      (id 1) 
+      (at 41.656 185.42 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 33.02 182.88 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 33.02 182.88 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "b07190dd-a65a-454c-b929-98fc62af6237")
+    ) 
+    (pin "2" 
+      (uuid "84a6cf9c-0b7f-4a29-8d2e-62528306e883")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 33.02 176.53) 
+      (xy 33.02 170.18)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "58b3f491-1781-4816-bc7f-2e41cd6fe0e6")
+  ) 
+  (wire 
+    (pts 
+      (xy 33.02 170.18) 
+      (xy 73.66 170.18)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "dc723513-9d01-4d97-8a4e-ad1b00ef31bd")
+  ) 
+  (wire 
+    (pts 
+      (xy 73.66 170.18) 
+      (xy 73.66 190.5)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "2d28c797-6847-479a-a6a8-d4f2fd1a6e10")
+  ) 
+  (wire 
+    (pts 
+      (xy 73.66 170.18) 
+      (xy 73.66 167.64)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "a8e2ab20-55e5-4b1f-81df-ca865d1282af")
+  ) 
+  (junction 
+    (at 73.66 170.18) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "ec68836b-86d2-4fbf-836d-3d462158672a")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:V33") 
+    (at 73.66 167.64 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "06bb3e2f-23bc-4ccc-b93f-201dc2748272") 
+    (property "Reference" "#PWR010" 
+      (id 0) 
+      (at 73.66 167.64 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "+3V3" 
+      (id 1) 
+      (at 73.66 164.2872 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 73.66 167.64 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 73.66 167.64 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "78ceb67a-ac33-44e7-ad3e-56ac48473755")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 33.02 189.23) 
+      (xy 33.02 193.04)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "855ca869-2e0f-4bda-b088-ad4e6047c75f")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 33.02 193.04 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "5fd1cf5d-0573-449b-a79a-b94226262e18") 
+    (property "Reference" "#PWR011" 
+      (id 0) 
+      (at 33.02 193.04 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 33.02 197.993 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 33.02 193.04 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 33.02 193.04 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "e46541b6-d82f-474c-89f8-db81b4ed8407")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 19.05 205.74) 
+      (xy 53.34 205.74)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "d588a1bf-308a-49f1-a743-1e74889ee6a2")
+  ) 
+  (label "MIC_BCLK" 
+    (at 19.05 205.74 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "85c1b736-1e50-40f8-9c77-92e7b1d98831")
+  ) 
+  (wire 
+    (pts 
+      (xy 19.05 210.82) 
+      (xy 53.34 210.82)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "f3b1f0fa-6883-42ee-934e-9c15dbeb9329")
+  ) 
+  (label "MIC_WS" 
+    (at 19.05 210.82 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "38d41207-d338-44da-b105-3d1d14401834")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:R") 
+    (at 109.22 226.06 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "8c30a861-80f0-4399-b9e4-d1105e19b529") 
+    (property "Reference" "R1" 
+      (id 0) 
+      (at 116.84 223.52 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "100k" 
+      (id 1) 
+      (at 116.84 228.6 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 109.22 226.06 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 109.22 226.06 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "62a4ee6f-5529-4aac-8698-c9022cacd7a2")
+    ) 
+    (pin "2" 
+      (uuid "a1575418-ef7e-4c7c-b742-4fad75d84f97")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 93.98 208.28) 
+      (xy 109.22 208.28)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "aea93a21-fb0a-4057-a4de-5c1f76662e45")
+  ) 
+  (wire 
+    (pts 
+      (xy 109.22 208.28) 
+      (xy 110.49 208.28)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "f19370ef-e4fa-4b9e-829b-259d0ea8120f")
+  ) 
+  (label "MIC_SD" 
+    (at 110.49 208.28 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "48b414b3-d273-41cb-b42f-228b187d44b9")
+  ) 
+  (wire 
+    (pts 
+      (xy 109.22 208.28) 
+      (xy 109.22 219.71)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "4b0e4ae6-f9cf-4ef3-96b8-e64e3c28663c")
+  ) 
+  (junction 
+    (at 109.22 208.28) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "b51dfb6c-3999-4d54-aa0f-4909735ac3ba")
+  ) 
+  (wire 
+    (pts 
+      (xy 68.58 226.06) 
+      (xy 68.58 243.84)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "fd414a0d-6b80-4fd3-85f3-baa0957434c9")
+  ) 
+  (wire 
+    (pts 
+      (xy 68.58 243.84) 
+      (xy 78.74 243.84)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "7c395e01-9109-4f68-b138-5e3091908421")
+  ) 
+  (wire 
+    (pts 
+      (xy 78.74 243.84) 
+      (xy 109.22 243.84)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "6b5acdf0-a2a2-44fa-81c5-b9959d27ef88")
+  ) 
+  (wire 
+    (pts 
+      (xy 78.74 226.06) 
+      (xy 78.74 243.84)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "a10eb4e3-46f5-42a7-af5a-b3ba178982b4")
+  ) 
+  (junction 
+    (at 78.74 243.84) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "4315a219-f049-443a-90b0-326bdbe91bd1")
+  ) 
+  (wire 
+    (pts 
+      (xy 109.22 232.41) 
+      (xy 109.22 243.84)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "733bb802-4b8e-4ec5-9d90-f8d73176aa44")
+  ) 
+  (wire 
+    (pts 
+      (xy 78.74 243.84) 
+      (xy 78.74 248.92)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "2b61d5cc-e986-4b9f-86a4-d68ca5c63026")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 78.74 248.92 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "d8823a6b-0794-4b4f-98c6-a978f18eb6aa") 
+    (property "Reference" "#PWR012" 
+      (id 0) 
+      (at 78.74 248.92 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 78.74 253.873 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 78.74 248.92 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 78.74 248.92 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "d72af0e4-646e-4752-a8e6-9638231d724e")
+    )
+  ) 
+  (text "I2S RX • L/R = GND (kênh trái)." 
+    (at 17.78 256.54 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "ed0a2374-4623-42f4-a4eb-d1da38e82be2")
+  ) 
+  (text "C3 đặt sát VDD; R1 kéo SD xuống GND." 
+    (at 17.78 261.62 0) 
+    (effects 
+      (font 
+        (size 1.3 1.3)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "baa7d3fe-8cf6-4e39-b28d-93f120d4a8e9")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:MAX98357A_Module") 
+    (at 198.12 210.82 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "f3290f1e-6a43-4f17-8de4-3b6d5a3f68a5") 
+    (property "Reference" "U3" 
+      (id 0) 
+      (at 208.28 192.278 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "MAX98357A" 
+      (id 1) 
+      (at 210.82 229.362 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 198.12 210.82 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 198.12 210.82 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "BCLK" 
+      (uuid "2c512eff-05ba-4736-8591-dec69fb4b635")
+    ) 
+    (pin "LRC" 
+      (uuid "0b862964-1a50-4d13-ab0e-66935502f262")
+    ) 
+    (pin "DIN" 
+      (uuid "f71ede0e-0755-431b-ae32-63bbd0f3a16e")
+    ) 
+    (pin "SD" 
+      (uuid "be487d8b-04d5-46c4-9251-d65031046e23")
+    ) 
+    (pin "GAIN" 
+      (uuid "00a29b16-8c28-40b8-8b88-633cac4030b1")
+    ) 
+    (pin "OUTP" 
+      (uuid "a516c99f-a303-467d-a8ff-b468504de05a")
+    ) 
+    (pin "OUTN" 
+      (uuid "a87a3f2d-044f-4955-a144-14cac3139437")
+    ) 
+    (pin "VIN" 
+      (uuid "1f710fe9-39a5-4d98-bf26-4cee05f76a34")
+    ) 
+    (pin "GND" 
+      (uuid "b31c0207-7f7a-4360-9844-de5590b07a74")
+    )
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:C_Polarized") 
+    (at 152.4 180.34 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "078495e3-f08b-4e8b-a344-2782fe60a037") 
+    (property "Reference" "C2" 
+      (id 0) 
+      (at 165.1 177.8 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "470uF/16V" 
+      (id 1) 
+      (at 165.1 182.88 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 152.4 180.34 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 152.4 180.34 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "53d08ed4-398a-4aa7-93c0-a066ce0d7692")
+    ) 
+    (pin "2" 
+      (uuid "4cf03264-7140-4abc-a441-d484659dafdb")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 173.99) 
+      (xy 152.4 170.18)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "2d02d061-4d8c-43df-a25e-1f2d9ce886e4")
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 170.18) 
+      (xy 198.12 170.18)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "a428af26-749f-4ccc-870c-a2f498c380c6")
+  ) 
+  (wire 
+    (pts 
+      (xy 198.12 170.18) 
+      (xy 198.12 190.5)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "426eec34-2311-4b0c-b310-8d2bdd34e521")
+  ) 
+  (wire 
+    (pts 
+      (xy 198.12 170.18) 
+      (xy 198.12 167.64)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "2bb2ef10-ff98-43a3-8d90-67333d6f3c3b")
+  ) 
+  (junction 
+    (at 198.12 170.18) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "5fd6ad32-94c5-4bf3-aac0-ec1f7b4e08bd")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:V5") 
+    (at 198.12 167.64 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "bc1cb869-43a4-4faa-bed9-d7d5e86efce5") 
+    (property "Reference" "#PWR013" 
+      (id 0) 
+      (at 198.12 167.64 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "+5V" 
+      (id 1) 
+      (at 198.12 164.2872 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 198.12 167.64 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 198.12 167.64 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "bddb6405-4db9-4923-a7f0-c70660c212ff")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 152.4 186.69) 
+      (xy 152.4 190.5)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "e11a8dbd-09de-4391-9c13-1a3a6821555b")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 152.4 190.5 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "98f665d1-8537-4b57-a865-2349bbba3c72") 
+    (property "Reference" "#PWR014" 
+      (id 0) 
+      (at 152.4 190.5 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 152.4 195.453 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 152.4 190.5 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 152.4 190.5 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "e589ba55-d67f-4d80-8514-efdb36c036fe")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 140.97 200.66) 
+      (xy 177.8 200.66)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "54294826-60a3-448b-b60c-650ea6e6e6e6")
+  ) 
+  (label "AMP_BCLK" 
+    (at 140.97 200.66 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "1dce15ca-ea42-4ed0-87c8-96f24301d8ef")
+  ) 
+  (wire 
+    (pts 
+      (xy 140.97 205.74) 
+      (xy 177.8 205.74)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "563ee14e-3f4f-4d8f-b08a-f5d30a067786")
+  ) 
+  (label "AMP_LRCLK" 
+    (at 140.97 205.74 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "fd9beebc-a2ed-4f7e-95a6-17575f538d9d")
+  ) 
+  (wire 
+    (pts 
+      (xy 140.97 210.82) 
+      (xy 177.8 210.82)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "93dc26b7-6cca-4970-9888-4774e09562e4")
+  ) 
+  (label "AMP_DIN" 
+    (at 140.97 210.82 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "199fa5c6-b798-4adc-a202-3dd344155245")
+  ) 
+  (no_connect 
+    (at 177.8 215.9) 
+    (uuid "261bc910-3786-4308-bbef-3dac5aea9cf1")
+  ) 
+  (no_connect 
+    (at 177.8 220.98) 
+    (uuid "9dce705c-0a5a-44f9-a3e5-bab5eb33ed5f")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:Speaker") 
+    (at 248.92 210.82 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "801bea75-774b-413c-9099-91de1d2a841a") 
+    (property "Reference" "LS1" 
+      (id 0) 
+      (at 248.92 200.152 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "4Ω / 3W" 
+      (id 1) 
+      (at 248.92 220.98 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 248.92 210.82 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 248.92 210.82 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "8e7fa26a-e1ce-480c-a2c8-9e3674054ede")
+    ) 
+    (pin "2" 
+      (uuid "5a9ba00a-1db5-405f-b4b2-941747daa2ee")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 218.44 208.28) 
+      (xy 238.76 208.28)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "c22b7211-b0df-435c-8a3d-6ad9ba2975e9")
+  ) 
+  (wire 
+    (pts 
+      (xy 218.44 213.36) 
+      (xy 238.76 213.36)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "b638d59a-0484-41eb-8d45-fd7b0b2e70d6")
+  ) 
+  (wire 
+    (pts 
+      (xy 198.12 231.14) 
+      (xy 198.12 238.76)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "4be2c381-167f-402f-af31-968f909b9500")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 198.12 238.76 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "54ec81a0-9f82-4255-912e-cf7b975b02fa") 
+    (property "Reference" "#PWR015" 
+      (id 0) 
+      (at 198.12 238.76 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 198.12 243.713 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 198.12 238.76 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 198.12 238.76 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "43c92749-6e3c-477d-bd6e-d60550d6b9b0")
+    )
+  ) 
+  (text "SD/GAIN: mặc định module; kiểm tra pull-up SD." 
+    (at 139.7 247.65 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "b8801ed9-5fe2-4e11-b3c0-b75ed86eb0f0")
+  ) 
+  (text "Nếu thiếu bias SD: 1M lên 5V. Loa BTL, không nối GND." 
+    (at 139.7 254 0) 
+    (effects 
+      (font 
+        (size 1.31 1.31)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "081aa601-b2c5-4386-b3c5-cb457af2ed0e")
+  ) 
+  (text "C2 gần VIN, kiểm tra inrush và sụt áp." 
+    (at 139.7 259.08 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "8b0a5fee-b06e-4665-bea6-f48eebd41fce")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:OLED_Module") 
+    (at 353.06 210.82 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "aee1e49b-dc78-4eb5-a989-222bebc03a39") 
+    (property "Reference" "U4" 
+      (id 0) 
+      (at 363.22 195.072 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "OLED 0.96 128x64" 
+      (id 1) 
+      (at 368.3 226.822 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 353.06 210.82 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 353.06 210.82 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "SDA" 
+      (uuid "15e49dec-5903-48f6-a5d7-6fd378bef162")
+    ) 
+    (pin "SCL" 
+      (uuid "2c68f732-0ce1-4f3a-b337-2d1673be05dd")
+    ) 
+    (pin "VCC" 
+      (uuid "66798f29-bead-4070-a7f6-6a8f561c245d")
+    ) 
+    (pin "GND" 
+      (uuid "07cf496a-8f3e-4483-bea4-e4bb4840fb82")
+    )
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:R") 
+    (at 314.96 182.88 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "759c3b31-8518-4a64-912b-bd50221214f4") 
+    (property "Reference" "R2" 
+      (id 0) 
+      (at 325.12 180.34 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "4.7k DNP" 
+      (id 1) 
+      (at 325.12 185.42 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 314.96 182.88 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 314.96 182.88 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "84023079-8731-4f47-a6fa-b2636610de8f")
+    ) 
+    (pin "2" 
+      (uuid "fcf9b8b1-231b-4017-9d99-5d04bf86a740")
+    )
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:R") 
+    (at 289.56 182.88 0) 
+    (unit 1) 
+    (in_bom yes) 
+    (on_board yes) 
+    (uuid "576895e1-3c5e-4b2c-b8a4-5a81790a7ffd") 
+    (property "Reference" "R3" 
+      (id 0) 
+      (at 299.72 180.34 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        )
+      )
+    ) 
+    (property "Value" "4.7k DNP" 
+      (id 1) 
+      (at 299.72 185.42 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 289.56 182.88 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 289.56 182.88 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "0a6a1e60-4570-4301-9f79-63ee50cbec8f")
+    ) 
+    (pin "2" 
+      (uuid "2a6705c0-4c59-4d4f-a3c9-194584ee7493")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 289.56 176.53) 
+      (xy 289.56 170.18)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "22c4b977-975f-42dd-98e9-e65c5b993bfa")
+  ) 
+  (wire 
+    (pts 
+      (xy 289.56 170.18) 
+      (xy 314.96 170.18)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "70bdf381-aebe-4c66-95ff-d5e98e0e0b20")
+  ) 
+  (wire 
+    (pts 
+      (xy 314.96 170.18) 
+      (xy 353.06 170.18)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "a2a5f11d-c0bc-4d84-b0eb-9f95a9c1d359")
+  ) 
+  (wire 
+    (pts 
+      (xy 353.06 170.18) 
+      (xy 353.06 193.04)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "e1d1efdf-c85a-41ba-9b9b-ffae55b00abd")
+  ) 
+  (wire 
+    (pts 
+      (xy 314.96 176.53) 
+      (xy 314.96 170.18)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "4c9cd041-f1c2-4c91-9dba-08dca0fcd990")
+  ) 
+  (junction 
+    (at 314.96 170.18) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "235de2b9-29c5-4ae2-8e19-ace5dca91142")
+  ) 
+  (wire 
+    (pts 
+      (xy 353.06 170.18) 
+      (xy 353.06 167.64)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "ba4f2612-fd8e-4a2b-b022-dd2215d5f98b")
+  ) 
+  (junction 
+    (at 353.06 170.18) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "7d60685a-ab3e-40f1-ae33-5c29ffa9b421")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:V33") 
+    (at 353.06 167.64 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "f7d58366-dc7c-4ca7-a4b6-0de2320d922f") 
+    (property "Reference" "#PWR016" 
+      (id 0) 
+      (at 353.06 167.64 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "+3V3" 
+      (id 1) 
+      (at 353.06 164.2872 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 353.06 167.64 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 353.06 167.64 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "b26d5f6d-fed4-4012-8987-885abc9f9bc5")
+    )
+  ) 
+  (wire 
+    (pts 
+      (xy 304.8 208.28) 
+      (xy 314.96 208.28)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "f6a0f92b-4c5b-4955-a9e1-1f4b0bab83aa")
+  ) 
+  (wire 
+    (pts 
+      (xy 314.96 208.28) 
+      (xy 332.74 208.28)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "755a4e68-9402-4900-b67c-e31b4d6ecf2f")
+  ) 
+  (label "I2C_SDA" 
+    (at 304.8 208.28 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "dab66cf4-0f0e-442e-a420-0286c89aa71b")
+  ) 
+  (wire 
+    (pts 
+      (xy 314.96 189.23) 
+      (xy 314.96 208.28)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "2e47f06c-b82b-4e1d-a6b6-55cc77914ee2")
+  ) 
+  (junction 
+    (at 314.96 208.28) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "95437659-5092-493c-9e95-8ef4f949ba7d")
+  ) 
+  (wire 
+    (pts 
+      (xy 281.94 213.36) 
+      (xy 289.56 213.36)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "345b7d51-4407-4a5f-87ab-cedce73b2835")
+  ) 
+  (wire 
+    (pts 
+      (xy 289.56 213.36) 
+      (xy 332.74 213.36)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "e76ba9e2-2019-4794-a387-da320d76df35")
+  ) 
+  (label "I2C_SCL" 
+    (at 281.94 213.36 0) 
+    (effects 
+      (font 
+        (size 1.27 1.27)
+      ) 
+      (justify left bottom)
+    ) 
+    (uuid "26b09758-ffc2-497c-ba89-1fbfa4553225")
+  ) 
+  (wire 
+    (pts 
+      (xy 289.56 189.23) 
+      (xy 289.56 213.36)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "ce560744-f5c0-470c-87a6-89c1535e7df5")
+  ) 
+  (junction 
+    (at 289.56 213.36) 
+    (diameter 0) 
+    (color 0 0 0 0) 
+    (uuid "94ad4e80-cef3-4cb0-81ed-0e6010136fa2")
+  ) 
+  (wire 
+    (pts 
+      (xy 353.06 228.6) 
+      (xy 353.06 238.76)
+    ) 
+    (stroke 
+      (width 0) 
+      (type default)
+    ) 
+    (uuid "7b226438-5330-4077-8b03-f5786310ea68")
+  ) 
+  (symbol 
+    (lib_id "EdgeBot:GND") 
+    (at 353.06 238.76 0) 
+    (unit 1) 
+    (in_bom no) 
+    (on_board no) 
+    (uuid "06675bad-d7f1-442b-98f5-25aba9a97a13") 
+    (property "Reference" "#PWR017" 
+      (id 0) 
+      (at 353.06 238.76 0) 
+      (effects 
+        (font 
+          (size 1.5 1.5)
+        ) hide
+      )
+    ) 
+    (property "Value" "GND" 
+      (id 1) 
+      (at 353.06 243.713 0) 
+      (effects 
+        (font 
+          (size 1.35 1.35)
+        )
+      )
+    ) 
+    (property "Footprint" "" 
+      (id 2) 
+      (at 353.06 238.76 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (property "Datasheet" "" 
+      (id 3) 
+      (at 353.06 238.76 0) 
+      (effects 
+        (font 
+          (size 1.27 1.27)
+        ) hide
+      )
+    ) 
+    (pin "1" 
+      (uuid "ad94feae-b93a-4982-aea1-314af3e3530a")
+    )
+  ) 
+  (text "SSD1306/SSD1315: I2C, thường 0x3C." 
+    (at 279.4 247.65 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "9673c3b0-78fe-419d-abac-588c08532f0c")
+  ) 
+  (text "R2/R3 chỉ lắp nếu module chưa có pull-up 3V3." 
+    (at 279.4 254 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "19801915-1e5b-4f88-ba6a-f6c4f680715e")
+  ) 
+  (text "Nguồn OLED 3V3, không dùng pull-up 5V." 
+    (at 279.4 259.08 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "db300412-0450-4386-b801-9b9ce46fc0db")
+  ) 
+  (text "NGUYÊN TẮC: nối các net cùng tên; mọi GND chung. Không nối OUT+ hoặc OUT- của loa xuống GND." 
+    (at 12.7 274.32 0) 
+    (effects 
+      (font 
+        (size 1.45 1.45)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "5a43bc97-ba78-4ad0-9bb3-c510405148f5")
+  ) 
+  (text "Module-level carrier • Chưa gán footprint • Xác nhận đúng pinout board trước khi sản xuất PCB." 
+    (at 12.7 279.4 0) 
+    (effects 
+      (font 
+        (size 1.35 1.35)
+      ) 
+      (justify left top)
+    ) 
+    (uuid "a0af16a7-ed0d-4d66-964d-7c9c297fe173")
+  ) 
+  (sheet_instances 
+    (path "/" 
+      (page "1")
+    )
+  ) 
+  (symbol_instances 
+    (path "/877b99f4-0b6c-44b0-8a50-23684a2c465a" 
+      (reference "J2") 
+      (unit 1) 
+      (value "USB-C 5V SINK") 
+      (footprint "")
+    ) 
+    (path "/28209e1e-6503-41d4-ba14-3b70ec1c6602" 
+      (reference "C1") 
+      (unit 1) 
+      (value "470uF/16V DNP") 
+      (footprint "")
+    ) 
+    (path "/a78afc0a-f8cc-4085-a33b-995542216361" 
+      (reference "#PWR001") 
+      (unit 1) 
+      (value "+5V") 
+      (footprint "")
+    ) 
+    (path "/0537ccb5-30c8-4caa-9bf9-856979f8577a" 
+      (reference "#PWR002") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    ) 
+    (path "/ff685d08-d574-47bf-9d02-611d241c7723" 
+      (reference "R4") 
+      (unit 1) 
+      (value "10k") 
+      (footprint "")
+    ) 
+    (path "/7ca81859-aaaf-4609-bff3-7cb1996945bf" 
+      (reference "SW1") 
+      (unit 1) 
+      (value "TALK") 
+      (footprint "")
+    ) 
+    (path "/42aacb00-b899-4cb4-ad42-020d935958bf" 
+      (reference "R5") 
+      (unit 1) 
+      (value "10k") 
+      (footprint "")
+    ) 
+    (path "/974d3220-29ec-44bb-a930-c77d889b0cee" 
+      (reference "SW2") 
+      (unit 1) 
+      (value "VOL +") 
+      (footprint "")
+    ) 
+    (path "/78cb2d1a-d4ae-4e8a-aaab-9877d50e4cb5" 
+      (reference "R6") 
+      (unit 1) 
+      (value "10k") 
+      (footprint "")
+    ) 
+    (path "/daac61d9-8af5-4b85-aa8f-5ef7d42466bf" 
+      (reference "SW3") 
+      (unit 1) 
+      (value "VOL -") 
+      (footprint "")
+    ) 
+    (path "/f6891083-7dd8-46c3-885c-8a8658a5f5dc" 
+      (reference "#PWR003") 
+      (unit 1) 
+      (value "+3V3") 
+      (footprint "")
+    ) 
+    (path "/30d5be80-6f5c-4cbc-9160-7d5556e828cd" 
+      (reference "#PWR004") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    ) 
+    (path "/f4e575e2-df27-4561-b4e7-c0f262f03638" 
+      (reference "U1") 
+      (unit 1) 
+      (value "ESP32-S3 N16R8 DEVKIT") 
+      (footprint "")
+    ) 
+    (path "/40a1a7d1-641b-4f5f-9da4-3dcc8e6b86af" 
+      (reference "#PWR005") 
+      (unit 1) 
+      (value "+3V3") 
+      (footprint "")
+    ) 
+    (path "/d378ff17-6d10-49fb-8333-5c960a829050" 
+      (reference "#PWR006") 
+      (unit 1) 
+      (value "+5V") 
+      (footprint "")
+    ) 
+    (path "/56decfc5-0b4c-434d-abf4-10c54131c98c" 
+      (reference "#PWR007") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    ) 
+    (path "/ea02f5dd-9767-4a50-88f8-fd7d6b9e9a50" 
+      (reference "#PWR008") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    ) 
+    (path "/4adb51cd-65de-4009-aee9-6b72299170ab" 
+      (reference "#PWR009") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    ) 
+    (path "/409ebf12-ad2c-4aad-8ca8-d73bb119d322" 
+      (reference "U2") 
+      (unit 1) 
+      (value "INMP441") 
+      (footprint "")
+    ) 
+    (path "/97acd06c-8920-4ec1-8436-ea661c44662e" 
+      (reference "C3") 
+      (unit 1) 
+      (value "100nF") 
+      (footprint "")
+    ) 
+    (path "/06bb3e2f-23bc-4ccc-b93f-201dc2748272" 
+      (reference "#PWR010") 
+      (unit 1) 
+      (value "+3V3") 
+      (footprint "")
+    ) 
+    (path "/5fd1cf5d-0573-449b-a79a-b94226262e18" 
+      (reference "#PWR011") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    ) 
+    (path "/8c30a861-80f0-4399-b9e4-d1105e19b529" 
+      (reference "R1") 
+      (unit 1) 
+      (value "100k") 
+      (footprint "")
+    ) 
+    (path "/d8823a6b-0794-4b4f-98c6-a978f18eb6aa" 
+      (reference "#PWR012") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    ) 
+    (path "/f3290f1e-6a43-4f17-8de4-3b6d5a3f68a5" 
+      (reference "U3") 
+      (unit 1) 
+      (value "MAX98357A") 
+      (footprint "")
+    ) 
+    (path "/078495e3-f08b-4e8b-a344-2782fe60a037" 
+      (reference "C2") 
+      (unit 1) 
+      (value "470uF/16V") 
+      (footprint "")
+    ) 
+    (path "/bc1cb869-43a4-4faa-bed9-d7d5e86efce5" 
+      (reference "#PWR013") 
+      (unit 1) 
+      (value "+5V") 
+      (footprint "")
+    ) 
+    (path "/98f665d1-8537-4b57-a865-2349bbba3c72" 
+      (reference "#PWR014") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    ) 
+    (path "/801bea75-774b-413c-9099-91de1d2a841a" 
+      (reference "LS1") 
+      (unit 1) 
+      (value "4Ω / 3W") 
+      (footprint "")
+    ) 
+    (path "/54ec81a0-9f82-4255-912e-cf7b975b02fa" 
+      (reference "#PWR015") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    ) 
+    (path "/aee1e49b-dc78-4eb5-a989-222bebc03a39" 
+      (reference "U4") 
+      (unit 1) 
+      (value "OLED 0.96 128x64") 
+      (footprint "")
+    ) 
+    (path "/759c3b31-8518-4a64-912b-bd50221214f4" 
+      (reference "R2") 
+      (unit 1) 
+      (value "4.7k DNP") 
+      (footprint "")
+    ) 
+    (path "/576895e1-3c5e-4b2c-b8a4-5a81790a7ffd" 
+      (reference "R3") 
+      (unit 1) 
+      (value "4.7k DNP") 
+      (footprint "")
+    ) 
+    (path "/f7d58366-dc7c-4ca7-a4b6-0de2320d922f" 
+      (reference "#PWR016") 
+      (unit 1) 
+      (value "+3V3") 
+      (footprint "")
+    ) 
+    (path "/06675bad-d7f1-442b-98f5-25aba9a97a13" 
+      (reference "#PWR017") 
+      (unit 1) 
+      (value "GND") 
+      (footprint "")
+    )
+  )
+)
