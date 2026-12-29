@@ -84,7 +84,7 @@ GenerateClassCluster=0
 DocumentUniqueId=XHDHOUYW
 
 [Document3]
-DocumentPath=..\..\..\..\lib\CHTLAB_LIB.IntLib
+DocumentPath=..\LIB\CHTLAB_LIB.IntLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -101,7 +101,7 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document4]
-DocumentPath=..\..\..\..\lib\Thuvien3D.IntLib
+DocumentPath=..\LIB\Thuvien3D.IntLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -135,7 +135,24 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document6]
-DocumentPath=..\LIB\lib\main_mini_Bun\main_mini_Bun\main_mini_module.IntLib
+DocumentPath=D:\lib\main_mini_Bun\main_mini_Bun\main_mini_module.IntLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document7]
+DocumentPath=D:\lib\Altium-Library\Project Outputs for altium_lib_datn\altium_lib_datn.IntLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
