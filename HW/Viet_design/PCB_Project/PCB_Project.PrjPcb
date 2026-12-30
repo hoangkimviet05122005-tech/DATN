@@ -118,7 +118,7 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document5]
-DocumentPath=..\LIB\ESP32-S3-DEVKITC-1-N8R2.IntLib
+DocumentPath=..\LIB\ESP32-S3-WROOM-1-N16R8.IntLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -167,6 +167,10 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
+
+[GeneratedDocument1]
+DocumentPath=Project Outputs for PCB_Project\Design Rule Check - Viet_design.html
+DItemRevisionGUID=
 
 [Configuration1]
 Name=Sources
