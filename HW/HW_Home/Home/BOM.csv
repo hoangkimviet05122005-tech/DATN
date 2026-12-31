@@ -1,0 +1,34 @@
+Reference,Value,Footprint,Library,Component
+U1,ESP32-C3 SuperMini,MODULE_ESP32-C3_SUPERMINI_TH,ESP32-C3_SUPERMINI_TH.IntLib,ESP32-C3_SUPERMINI_TH
+C3,10u,tu 0805,Capacitor.SchLib,Tu 0805 106 16V 10%
+U2,DHT11,SENSOR-DHT11,DHT11.IntLib,DHT11
+C4,100n,tu 0805,Capacitor.SchLib,Tu 0805 104 50V 10%
+R1,4.7k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 4.7k
+Q1,2N7002,2N7002,CHTLAB_LIB.IntLib,FET 2N7002
+R2,4.7k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 4.7k
+J2,MQ-6,JP 1x4 CT,Jump.SchLib,JP 1x4 2.54 Cai Thang
+C5,100n,tu 0805,Capacitor.SchLib,Tu 0805 104 50V 10%
+R3,33k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 33k
+R4,22k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 22k
+C6,100n,tu 0805,Capacitor.SchLib,Tu 0805 104 50V 10%
+Q5,2N7002,2N7002,CHTLAB_LIB.IntLib,FET 2N7002
+Q6,2N7002,2N7002,CHTLAB_LIB.IntLib,FET 2N7002
+R5,47k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 47k
+R11,4.7k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 4.7k
+R12,2.2k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 2.2k
+R6,100R,tro smd 0805,Resistor.SchLib,Tro 0805 5% 100R
+C7,100n,tu 0805,Capacitor.SchLib,Tu 0805 104 50V 10%
+J3,SG90,JP 1x3 DT,Jump.SchLib,JP 1x3 2.54 Duc Thang
+C8,470u DNP,tu hoa 8mm,Capacitor.SchLib,Tu Hoa 470uF 16V 8x11
+J4,FAN 5V,JP 1x2 DT,Jump.SchLib,JP 1x2 2.54 Duc Thang
+Q2,AO4435,AO4435,TranFet.SchLib,FET AO4435
+D1,SS14,DIODE SMA,Diode.SchLib,Diode SS14 ( 1N5819)
+R13,4.7k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 4.7k
+Q4,BC817,SOT-23,TranFet.SchLib,Trans BC817
+R7,4.7k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 4.7k
+R8,47k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 47k
+J5,1x3 / 2N2222,JP 1x3 CT,Jump.SchLib,JP 1x3 2.54 Cai Thang
+R9,470R,Tro SMD 0805,Resistor.SchLib,Tro 0805 5% 470R
+R10,47k,tro smd 0805,Resistor.SchLib,Tro 0805 5% 47k
+D2,SS14,DIODE SMA,Diode.SchLib,Diode SS14 ( 1N5819)
+BZ1,5V ACTIVE,Coi Chip Speacker,Component.SchLib,Coi Chip Speaker
