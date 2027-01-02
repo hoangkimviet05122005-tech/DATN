@@ -1,0 +1,10 @@
+.venv/
+.cache/
+.env
+define_parameter.h
+models/
+data/*.db*
+*.log
+__pycache__/
+.pytest_cache/
+*.wav

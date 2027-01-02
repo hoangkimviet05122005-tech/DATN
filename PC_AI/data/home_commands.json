@@ -1,0 +1,64 @@
+{
+  "led_on": [
+    "Bật đèn",
+    "Mở đèn",
+    "Bật đèn phòng",
+    "Cho đèn sáng lên",
+    "Bật đèn trong nhà"
+  ],
+  "led_off": [
+    "Tắt đèn",
+    "Tắt đèn phòng",
+    "Tắt đèn trong nhà",
+    "Tắt hết đèn"
+  ],
+  "fan_on": [
+    "Bật quạt",
+    "Mở quạt",
+    "Cho quạt chạy",
+    "Khởi động quạt",
+    "Bật quạt trong phòng"
+  ],
+  "fan_off": [
+    "Tắt quạt",
+    "Dừng quạt",
+    "Cho quạt dừng lại",
+    "Tắt quạt trong phòng"
+  ],
+  "both_on": [
+    "Bật cả đèn và quạt"
+  ],
+  "both_off": [
+    "Tắt cả đèn và quạt"
+  ],
+  "buzzer_test": [
+    "Thử còi"
+  ],
+  "status_all": [
+    "Kiểm tra trạng thái nhà"
+  ],
+  "status_led": [
+    "Đèn đang bật hay tắt"
+  ],
+  "status_fan": [
+    "Quạt có đang chạy không"
+  ],
+  "status_door": [
+    "Cửa đang mở hay đóng"
+  ],
+  "read_temp": [
+    "Nhiệt độ phòng là bao nhiêu"
+  ],
+  "read_humidity": [
+    "Độ ẩm trong nhà là bao nhiêu"
+  ],
+  "read_gas": [
+    "Kiểm tra khí gas"
+  ],
+  "read_climate": [
+    "Đọc nhiệt độ và độ ẩm"
+  ],
+  "read_all": [
+    "Đọc tất cả cảm biến"
+  ]
+}

@@ -1,0 +1,22 @@
+menu "Home"
+    config HOME_CLOSE_US
+        int "SG90 close pulse (us)"
+        range 1000 2000
+        default 1100
+    config HOME_OPEN_US
+        int "SG90 open pulse (us)"
+        range 1000 2000
+        default 1900
+    config HOME_SERVO_MS
+        int "Servo drive time (ms)"
+        range 300 2000
+        default 800
+    config HOME_GAS_ALARM_MV
+        int "MQ-6 AO demo threshold in mV before divider (0 disables buzzer)"
+        range 0 5000
+        default 0
+    config HOME_GAS_WAIT_SEC
+        int "Minimum delay before demo comparison (seconds)"
+        range 0 86400
+        default 180
+endmenu

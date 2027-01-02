@@ -1,0 +1,6 @@
+build/
+*.log
+sdkconfig*
+!sdkconfig.defaults
+__pycache__/
+.vscode/

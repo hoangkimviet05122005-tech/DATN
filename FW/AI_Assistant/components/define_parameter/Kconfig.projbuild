@@ -1,0 +1,14 @@
+menu "AI Assistant"
+    config BOT_WIFI_SSID
+        string "WiFi SSID"
+        # Leave empty to configure over UART
+        default ""
+    config BOT_WIFI_PASSWORD
+        string "WiFi password"
+        default ""
+    config BOT_SERVER
+        string "PC HTTP address without trailing slash"
+        default "http://192.168.43.100:8000"
+endmenu
+
+
